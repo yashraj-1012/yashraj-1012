@@ -74,8 +74,8 @@ I'm a Computer Science undergraduate (2027) interested in building practical sof
 ## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yashraj-1012&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashraj-1012&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yashraj-1012&theme=tokyonight" alt="GitHub statistics">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yashraj-1012&theme=tokyonight" alt="Most used languages">
   <br>
   <img src="https://streak-stats.demolab.com?user=yashraj-1012&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
 </div>
